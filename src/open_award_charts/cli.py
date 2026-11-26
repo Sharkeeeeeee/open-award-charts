@@ -89,6 +89,12 @@ def main(argv: list[str] | None = None) -> None:
     m = sub.add_parser("mcp", help="run the MCP server on stdio")
     m.set_defaults(func=lambda _a: __import__("open_award_charts.server", fromlist=["main"]).main() or 0)
 
+    # Windows consoles default to a legacy code page that can't print program
+    # names such as 充足 or the en dashes in route labels.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure") and (stream.encoding or "").lower().replace("-", "") != "utf8":
+            stream.reconfigure(encoding="utf-8", errors="replace")
+
     a = ap.parse_args(argv)
     if not a.cmd:
         ap.print_help()
