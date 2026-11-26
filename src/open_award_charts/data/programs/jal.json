@@ -1,0 +1,1735 @@
+{
+  "$schema": "../schema/program.schema.json",
+  "id": "jal",
+  "name": "JAL Mileage Bank",
+  "name_zh": "日本航空 JAL Mileage Bank",
+  "currency": "miles",
+  "alliance": "oneworld",
+  "website": "https://www.jal.co.jp/en/jalmile/",
+  "charts": [
+    {
+      "id": "jal-international",
+      "name": "JAL International Award Tickets (JAL-operated, to/from Japan)",
+      "pricing": "variable",
+      "trip": "one_way",
+      "price_kind": "starting_at",
+      "carriers": [
+        "JL"
+      ],
+      "regions": {
+        "japan": {
+          "name": "Japan",
+          "countries": [
+            "JP"
+          ]
+        },
+        "haneda": {
+          "name": "Tokyo (Haneda)",
+          "airports": [
+            "HND"
+          ]
+        },
+        "tokyo": {
+          "name": "Tokyo (Haneda/Narita)",
+          "airports": [
+            "HND",
+            "NRT"
+          ]
+        },
+        "nrt_kix_ngo": {
+          "name": "Tokyo (Narita), Osaka (Kansai), Nagoya (Chubu)",
+          "airports": [
+            "NRT",
+            "KIX",
+            "NGO"
+          ]
+        },
+        "kix_ngo": {
+          "name": "Osaka (Kansai), Nagoya (Chubu)",
+          "airports": [
+            "KIX",
+            "NGO"
+          ]
+        },
+        "naha": {
+          "name": "Okinawa (Naha)",
+          "airports": [
+            "OKA"
+          ]
+        },
+        "dest_pek": {
+          "name": "Beijing",
+          "airports": [
+            "PEK",
+            "PKX"
+          ]
+        },
+        "dest_sha": {
+          "name": "Shanghai (Hongqiao)",
+          "airports": [
+            "SHA"
+          ]
+        },
+        "dest_pvg": {
+          "name": "Shanghai (Pudong)",
+          "airports": [
+            "PVG"
+          ]
+        },
+        "dest_can": {
+          "name": "Guangzhou",
+          "airports": [
+            "CAN"
+          ]
+        },
+        "dest_dlc": {
+          "name": "Dalian",
+          "airports": [
+            "DLC"
+          ]
+        },
+        "dest_tsn": {
+          "name": "Tianjin",
+          "airports": [
+            "TSN"
+          ]
+        },
+        "dest_hkg": {
+          "name": "Hong Kong",
+          "airports": [
+            "HKG"
+          ]
+        },
+        "taipei": {
+          "name": "Taipei",
+          "airports": [
+            "TPE",
+            "TSA"
+          ]
+        },
+        "dest_icn": {
+          "name": "Seoul",
+          "airports": [
+            "ICN",
+            "GMP"
+          ]
+        },
+        "dest_bkk": {
+          "name": "Bangkok",
+          "airports": [
+            "BKK"
+          ]
+        },
+        "dest_sin": {
+          "name": "Singapore",
+          "airports": [
+            "SIN"
+          ]
+        },
+        "dest_kul": {
+          "name": "Kuala Lumpur",
+          "airports": [
+            "KUL"
+          ]
+        },
+        "dest_cgk": {
+          "name": "Jakarta",
+          "airports": [
+            "CGK"
+          ]
+        },
+        "dest_han": {
+          "name": "Hanoi",
+          "airports": [
+            "HAN"
+          ]
+        },
+        "dest_sgn": {
+          "name": "Ho Chi Minh City",
+          "airports": [
+            "SGN"
+          ]
+        },
+        "dest_mnl": {
+          "name": "Manila",
+          "airports": [
+            "MNL"
+          ]
+        },
+        "dest_del": {
+          "name": "Delhi",
+          "airports": [
+            "DEL"
+          ]
+        },
+        "dest_blr": {
+          "name": "Bengaluru",
+          "airports": [
+            "BLR"
+          ]
+        },
+        "dest_gum": {
+          "name": "Guam",
+          "airports": [
+            "GUM"
+          ]
+        },
+        "dest_hnl": {
+          "name": "Honolulu",
+          "airports": [
+            "HNL"
+          ]
+        },
+        "dest_koa": {
+          "name": "Kona",
+          "airports": [
+            "KOA"
+          ]
+        },
+        "dest_syd": {
+          "name": "Sydney",
+          "airports": [
+            "SYD"
+          ]
+        },
+        "dest_mel": {
+          "name": "Melbourne",
+          "airports": [
+            "MEL"
+          ]
+        },
+        "dest_doh": {
+          "name": "Doha",
+          "airports": [
+            "DOH"
+          ]
+        },
+        "dest_lhr": {
+          "name": "London",
+          "airports": [
+            "LHR"
+          ]
+        },
+        "dest_cdg": {
+          "name": "Paris",
+          "airports": [
+            "CDG"
+          ]
+        },
+        "dest_fra": {
+          "name": "Frankfurt",
+          "airports": [
+            "FRA"
+          ]
+        },
+        "dest_hel": {
+          "name": "Helsinki",
+          "airports": [
+            "HEL"
+          ]
+        },
+        "dest_jfk": {
+          "name": "New York",
+          "airports": [
+            "JFK"
+          ]
+        },
+        "dest_bos": {
+          "name": "Boston",
+          "airports": [
+            "BOS"
+          ]
+        },
+        "dest_ord": {
+          "name": "Chicago",
+          "airports": [
+            "ORD"
+          ]
+        },
+        "dest_dfw": {
+          "name": "Dallas",
+          "airports": [
+            "DFW"
+          ]
+        },
+        "dest_sfo": {
+          "name": "San Francisco",
+          "airports": [
+            "SFO"
+          ]
+        },
+        "dest_lax": {
+          "name": "Los Angeles",
+          "airports": [
+            "LAX"
+          ]
+        },
+        "dest_san": {
+          "name": "San Diego",
+          "airports": [
+            "SAN"
+          ]
+        },
+        "dest_sea": {
+          "name": "Seattle",
+          "airports": [
+            "SEA"
+          ]
+        },
+        "dest_yvr": {
+          "name": "Vancouver",
+          "airports": [
+            "YVR"
+          ]
+        }
+      },
+      "award_types": {
+        "base": {
+          "name": "Base miles (lowest)"
+        }
+      },
+      "seasons": {
+        "low": {
+          "name": "Low season (First)"
+        },
+        "regular": {
+          "name": "Regular season (First)"
+        },
+        "high": {
+          "name": "High season (First)"
+        }
+      },
+      "rows": [
+        {
+          "label": "Japan – Beijing",
+          "between": [
+            "japan",
+            "dest_pek"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 10000,
+            "premium_economy": null,
+            "business": 24000
+          }
+        },
+        {
+          "label": "Japan – Shanghai (Hongqiao)",
+          "between": [
+            "japan",
+            "dest_sha"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 11000,
+            "premium_economy": 16000,
+            "business": 26000
+          }
+        },
+        {
+          "label": "Japan – Shanghai (Hongqiao)",
+          "between": [
+            "japan",
+            "dest_sha"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 36000
+          }
+        },
+        {
+          "label": "Japan – Shanghai (Hongqiao)",
+          "between": [
+            "japan",
+            "dest_sha"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 43000
+          }
+        },
+        {
+          "label": "Japan – Shanghai (Hongqiao)",
+          "between": [
+            "japan",
+            "dest_sha"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 50000
+          }
+        },
+        {
+          "label": "Japan – Shanghai (Pudong)",
+          "between": [
+            "japan",
+            "dest_pvg"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 10000,
+            "premium_economy": 15000,
+            "business": 24000
+          }
+        },
+        {
+          "label": "Japan – Shanghai (Pudong)",
+          "between": [
+            "japan",
+            "dest_pvg"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 36000
+          }
+        },
+        {
+          "label": "Japan – Shanghai (Pudong)",
+          "between": [
+            "japan",
+            "dest_pvg"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 43000
+          }
+        },
+        {
+          "label": "Japan – Shanghai (Pudong)",
+          "between": [
+            "japan",
+            "dest_pvg"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 50000
+          }
+        },
+        {
+          "label": "Japan – Guangzhou",
+          "between": [
+            "japan",
+            "dest_can"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 10000,
+            "premium_economy": null,
+            "business": 24000
+          }
+        },
+        {
+          "label": "Japan – Dalian",
+          "between": [
+            "japan",
+            "dest_dlc"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 10000,
+            "premium_economy": null,
+            "business": 24000
+          }
+        },
+        {
+          "label": "Japan – Tianjin",
+          "between": [
+            "japan",
+            "dest_tsn"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 10000,
+            "premium_economy": null,
+            "business": 24000
+          }
+        },
+        {
+          "label": "Japan – Hong Kong",
+          "between": [
+            "japan",
+            "dest_hkg"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 11000,
+            "premium_economy": 16000,
+            "business": 26000
+          }
+        },
+        {
+          "label": "Japan – Hong Kong",
+          "between": [
+            "japan",
+            "dest_hkg"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 36000
+          }
+        },
+        {
+          "label": "Japan – Hong Kong",
+          "between": [
+            "japan",
+            "dest_hkg"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 43000
+          }
+        },
+        {
+          "label": "Japan – Hong Kong",
+          "between": [
+            "japan",
+            "dest_hkg"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 50000
+          }
+        },
+        {
+          "label": "Taipei – Tokyo (Haneda)",
+          "between": [
+            "haneda",
+            "taipei"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 11000,
+            "premium_economy": null,
+            "business": 26000
+          }
+        },
+        {
+          "label": "Taipei – Tokyo (Narita), Osaka (Kansai), Nagoya (Chubu)",
+          "between": [
+            "nrt_kix_ngo",
+            "taipei"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 9000,
+            "premium_economy": null,
+            "business": 24000
+          }
+        },
+        {
+          "label": "Taipei – Okinawa (Naha)",
+          "between": [
+            "naha",
+            "taipei"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 7500,
+            "premium_economy": 15000,
+            "business": null
+          }
+        },
+        {
+          "label": "Japan – Seoul",
+          "between": [
+            "japan",
+            "dest_icn"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 7500,
+            "premium_economy": null,
+            "business": 18000
+          }
+        },
+        {
+          "label": "Bangkok – Tokyo (other than JL031/JL034)",
+          "between": [
+            "tokyo",
+            "dest_bkk"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 13500,
+            "premium_economy": 25000,
+            "business": 40000
+          }
+        },
+        {
+          "label": "Bangkok – Tokyo (other than JL031/JL034)",
+          "between": [
+            "tokyo",
+            "dest_bkk"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 67500
+          }
+        },
+        {
+          "label": "Bangkok – Tokyo (other than JL031/JL034)",
+          "between": [
+            "tokyo",
+            "dest_bkk"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 75000
+          }
+        },
+        {
+          "label": "Bangkok – Tokyo (other than JL031/JL034)",
+          "between": [
+            "tokyo",
+            "dest_bkk"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 82500
+          }
+        },
+        {
+          "label": "Bangkok – Osaka (Kansai), Nagoya (Chubu)",
+          "between": [
+            "kix_ngo",
+            "dest_bkk"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 12500,
+            "premium_economy": 20000,
+            "business": 37500
+          }
+        },
+        {
+          "label": "Bangkok – Osaka (Kansai), Nagoya (Chubu)",
+          "between": [
+            "kix_ngo",
+            "dest_bkk"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 67500
+          }
+        },
+        {
+          "label": "Bangkok – Osaka (Kansai), Nagoya (Chubu)",
+          "between": [
+            "kix_ngo",
+            "dest_bkk"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 75000
+          }
+        },
+        {
+          "label": "Bangkok – Osaka (Kansai), Nagoya (Chubu)",
+          "between": [
+            "kix_ngo",
+            "dest_bkk"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 82500
+          }
+        },
+        {
+          "label": "Japan – Singapore",
+          "between": [
+            "japan",
+            "dest_sin"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 13000,
+            "premium_economy": 25000,
+            "business": 40000
+          }
+        },
+        {
+          "label": "Japan – Singapore",
+          "between": [
+            "japan",
+            "dest_sin"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 67500
+          }
+        },
+        {
+          "label": "Japan – Singapore",
+          "between": [
+            "japan",
+            "dest_sin"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 75000
+          }
+        },
+        {
+          "label": "Japan – Singapore",
+          "between": [
+            "japan",
+            "dest_sin"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 82500
+          }
+        },
+        {
+          "label": "Japan – Kuala Lumpur",
+          "between": [
+            "japan",
+            "dest_kul"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 15000,
+            "premium_economy": 25000,
+            "business": 40000
+          }
+        },
+        {
+          "label": "Japan – Jakarta",
+          "between": [
+            "japan",
+            "dest_cgk"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 15000,
+            "premium_economy": 25000,
+            "business": 40000
+          }
+        },
+        {
+          "label": "Japan – Hanoi",
+          "between": [
+            "japan",
+            "dest_han"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 13000,
+            "premium_economy": 20000,
+            "business": 30000
+          }
+        },
+        {
+          "label": "Japan – Ho Chi Minh City",
+          "between": [
+            "japan",
+            "dest_sgn"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 13000,
+            "premium_economy": 20000,
+            "business": 30000
+          }
+        },
+        {
+          "label": "Japan – Manila",
+          "between": [
+            "japan",
+            "dest_mnl"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 10000,
+            "premium_economy": 15000,
+            "business": 24000
+          }
+        },
+        {
+          "label": "Japan – Delhi",
+          "between": [
+            "japan",
+            "dest_del"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 17500,
+            "premium_economy": 25000,
+            "business": 40000
+          }
+        },
+        {
+          "label": "Japan – Bengaluru",
+          "between": [
+            "japan",
+            "dest_blr"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 17500,
+            "premium_economy": 25000,
+            "business": 40000
+          }
+        },
+        {
+          "label": "Japan – Guam",
+          "between": [
+            "japan",
+            "dest_gum"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 10000,
+            "premium_economy": null,
+            "business": 23000
+          }
+        },
+        {
+          "label": "Japan – Honolulu",
+          "between": [
+            "japan",
+            "dest_hnl"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 20000,
+            "premium_economy": 30000,
+            "business": 43000
+          }
+        },
+        {
+          "label": "Japan – Honolulu",
+          "between": [
+            "japan",
+            "dest_hnl"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 90000
+          }
+        },
+        {
+          "label": "Japan – Honolulu",
+          "between": [
+            "japan",
+            "dest_hnl"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 100000
+          }
+        },
+        {
+          "label": "Japan – Honolulu",
+          "between": [
+            "japan",
+            "dest_hnl"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – Kona",
+          "between": [
+            "japan",
+            "dest_koa"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 25000,
+            "premium_economy": 35000,
+            "business": 45000
+          }
+        },
+        {
+          "label": "Japan – Kona",
+          "between": [
+            "japan",
+            "dest_koa"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 90000
+          }
+        },
+        {
+          "label": "Japan – Kona",
+          "between": [
+            "japan",
+            "dest_koa"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 100000
+          }
+        },
+        {
+          "label": "Japan – Kona",
+          "between": [
+            "japan",
+            "dest_koa"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – Sydney",
+          "between": [
+            "japan",
+            "dest_syd"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 23000,
+            "premium_economy": 31000,
+            "business": 45000
+          }
+        },
+        {
+          "label": "Japan – Sydney",
+          "between": [
+            "japan",
+            "dest_syd"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 90000
+          }
+        },
+        {
+          "label": "Japan – Sydney",
+          "between": [
+            "japan",
+            "dest_syd"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 97500
+          }
+        },
+        {
+          "label": "Japan – Sydney",
+          "between": [
+            "japan",
+            "dest_syd"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 105000
+          }
+        },
+        {
+          "label": "Japan – Melbourne",
+          "between": [
+            "japan",
+            "dest_mel"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 25000,
+            "premium_economy": 35000,
+            "business": 45000
+          }
+        },
+        {
+          "label": "Japan – Doha",
+          "between": [
+            "japan",
+            "dest_doh"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 20000,
+            "premium_economy": 30000,
+            "business": 50000
+          }
+        },
+        {
+          "label": "Japan – Doha",
+          "between": [
+            "japan",
+            "dest_doh"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 70000
+          }
+        },
+        {
+          "label": "Japan – Doha",
+          "between": [
+            "japan",
+            "dest_doh"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 80000
+          }
+        },
+        {
+          "label": "Japan – Doha",
+          "between": [
+            "japan",
+            "dest_doh"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 90000
+          }
+        },
+        {
+          "label": "Japan – London",
+          "between": [
+            "japan",
+            "dest_lhr"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 40000,
+            "business": 57000
+          }
+        },
+        {
+          "label": "Japan – London",
+          "between": [
+            "japan",
+            "dest_lhr"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – London",
+          "between": [
+            "japan",
+            "dest_lhr"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 125000
+          }
+        },
+        {
+          "label": "Japan – London",
+          "between": [
+            "japan",
+            "dest_lhr"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 140000
+          }
+        },
+        {
+          "label": "Japan – Paris",
+          "between": [
+            "japan",
+            "dest_cdg"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 40000,
+            "business": 57000
+          }
+        },
+        {
+          "label": "Japan – Paris",
+          "between": [
+            "japan",
+            "dest_cdg"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – Paris",
+          "between": [
+            "japan",
+            "dest_cdg"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 125000
+          }
+        },
+        {
+          "label": "Japan – Paris",
+          "between": [
+            "japan",
+            "dest_cdg"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 140000
+          }
+        },
+        {
+          "label": "Japan – Frankfurt",
+          "between": [
+            "japan",
+            "dest_fra"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 23000,
+            "premium_economy": 38000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Japan – Helsinki",
+          "between": [
+            "japan",
+            "dest_hel"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 23000,
+            "premium_economy": 38000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Japan – Helsinki",
+          "between": [
+            "japan",
+            "dest_hel"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – Helsinki",
+          "between": [
+            "japan",
+            "dest_hel"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 125000
+          }
+        },
+        {
+          "label": "Japan – Helsinki",
+          "between": [
+            "japan",
+            "dest_hel"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 140000
+          }
+        },
+        {
+          "label": "Japan – New York",
+          "between": [
+            "japan",
+            "dest_jfk"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 40000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Japan – New York",
+          "between": [
+            "japan",
+            "dest_jfk"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – New York",
+          "between": [
+            "japan",
+            "dest_jfk"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 125000
+          }
+        },
+        {
+          "label": "Japan – New York",
+          "between": [
+            "japan",
+            "dest_jfk"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 140000
+          }
+        },
+        {
+          "label": "Japan – Boston",
+          "between": [
+            "japan",
+            "dest_bos"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 40000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Japan – Chicago",
+          "between": [
+            "japan",
+            "dest_ord"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 40000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Japan – Chicago",
+          "between": [
+            "japan",
+            "dest_ord"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – Chicago",
+          "between": [
+            "japan",
+            "dest_ord"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 125000
+          }
+        },
+        {
+          "label": "Japan – Chicago",
+          "between": [
+            "japan",
+            "dest_ord"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 140000
+          }
+        },
+        {
+          "label": "Japan – Dallas",
+          "between": [
+            "japan",
+            "dest_dfw"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 40000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Japan – Dallas",
+          "between": [
+            "japan",
+            "dest_dfw"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – Dallas",
+          "between": [
+            "japan",
+            "dest_dfw"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 125000
+          }
+        },
+        {
+          "label": "Japan – Dallas",
+          "between": [
+            "japan",
+            "dest_dfw"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 140000
+          }
+        },
+        {
+          "label": "Japan – San Francisco",
+          "between": [
+            "japan",
+            "dest_sfo"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 40000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Japan – San Francisco",
+          "between": [
+            "japan",
+            "dest_sfo"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – San Francisco",
+          "between": [
+            "japan",
+            "dest_sfo"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 125000
+          }
+        },
+        {
+          "label": "Japan – San Francisco",
+          "between": [
+            "japan",
+            "dest_sfo"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 140000
+          }
+        },
+        {
+          "label": "Japan – Los Angeles",
+          "between": [
+            "japan",
+            "dest_lax"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 40000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Japan – Los Angeles",
+          "between": [
+            "japan",
+            "dest_lax"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – Los Angeles",
+          "between": [
+            "japan",
+            "dest_lax"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 125000
+          }
+        },
+        {
+          "label": "Japan – Los Angeles",
+          "between": [
+            "japan",
+            "dest_lax"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 140000
+          }
+        },
+        {
+          "label": "Japan – San Diego",
+          "between": [
+            "japan",
+            "dest_san"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 40000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Japan – Seattle",
+          "between": [
+            "japan",
+            "dest_sea"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 40000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Japan – Seattle",
+          "between": [
+            "japan",
+            "dest_sea"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – Seattle",
+          "between": [
+            "japan",
+            "dest_sea"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 125000
+          }
+        },
+        {
+          "label": "Japan – Seattle",
+          "between": [
+            "japan",
+            "dest_sea"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 140000
+          }
+        },
+        {
+          "label": "Japan – Vancouver",
+          "between": [
+            "japan",
+            "dest_yvr"
+          ],
+          "award": "base",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 40000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Japan – Vancouver",
+          "between": [
+            "japan",
+            "dest_yvr"
+          ],
+          "award": "base",
+          "season": "low",
+          "miles": {
+            "first": 110000
+          }
+        },
+        {
+          "label": "Japan – Vancouver",
+          "between": [
+            "japan",
+            "dest_yvr"
+          ],
+          "award": "base",
+          "season": "regular",
+          "miles": {
+            "first": 125000
+          }
+        },
+        {
+          "label": "Japan – Vancouver",
+          "between": [
+            "japan",
+            "dest_yvr"
+          ],
+          "award": "base",
+          "season": "high",
+          "miles": {
+            "first": 140000
+          }
+        }
+      ],
+      "fees": [
+        {
+          "amount": null,
+          "currency": null,
+          "per": "ticket",
+          "description": "Fuel surcharges, insurance surcharges, taxes and airport fees are extra"
+        }
+      ],
+      "rules": {
+        "plus": "When no base-miles seat is left, Award Ticket PLUS sells the seat for more miles depending on remaining seats (up to the maximums JAL publishes). PLUS does not apply to First Class.",
+        "first_season": "First Class miles depend on the season of the boarding date (Low/Regular/High)."
+      },
+      "notes": [
+        "Economy / Premium Economy / Business figures are base miles: the lowest price when base-miles seats are available.",
+        "First Class figures are shown for every season; the cheapest is Low season.",
+        "Bangkok flights JL031/JL034 cost more (17,500 / 30,000 / 45,000) and are not modelled separately.",
+        "JAL publishes routes by city; maintainers mapped cities to airports."
+      ],
+      "effective": "2026-04-16",
+      "sources": [
+        {
+          "url": "https://www.jal.co.jp/en/jalmile/use/jal/inter/miles_limited.html",
+          "title": "JAL International Award Tickets required mileage chart (updated April 16, 2026)",
+          "retrieved": "2026-11-26",
+          "quality": "official"
+        }
+      ]
+    },
+    {
+      "id": "oneworld",
+      "name": "oneworld Award Tickets (distance-based)",
+      "pricing": "fixed",
+      "trip": "journey",
+      "price_kind": "fixed",
+      "carriers": "oneworld member airlines (award itinerary on oneworld carriers)",
+      "distance_basis": "Total trip distance of the whole award itinerary (sum of sector mileage, surface sectors excluded).",
+      "regions": {},
+      "award_types": {
+        "standard": {
+          "name": "oneworld award"
+        }
+      },
+      "rows": [
+        {
+          "distance": [
+            1,
+            4000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 25000,
+            "business": 48000,
+            "first": 72000
+          }
+        },
+        {
+          "distance": [
+            4001,
+            8000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 40000,
+            "business": 80000,
+            "first": 100000
+          }
+        },
+        {
+          "distance": [
+            8001,
+            10000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 50000,
+            "business": 85000,
+            "first": 110000
+          }
+        },
+        {
+          "distance": [
+            10001,
+            12000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 60000,
+            "business": 110000,
+            "first": 160000
+          }
+        },
+        {
+          "distance": [
+            12001,
+            14000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 70000,
+            "business": 115000,
+            "first": 165000
+          }
+        },
+        {
+          "distance": [
+            14001,
+            20000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 90000,
+            "business": 120000,
+            "first": 170000
+          }
+        },
+        {
+          "distance": [
+            20001,
+            25000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 120000,
+            "business": 150000,
+            "first": 230000
+          }
+        },
+        {
+          "distance": [
+            25001,
+            29000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 140000,
+            "business": 190000,
+            "first": 280000
+          }
+        },
+        {
+          "distance": [
+            29001,
+            34000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 150000,
+            "business": 200000,
+            "first": 300000
+          }
+        },
+        {
+          "distance": [
+            34001,
+            50000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 160000,
+            "business": 220000,
+            "first": 330000
+          }
+        }
+      ],
+      "fees": [
+        {
+          "amount": null,
+          "currency": null,
+          "per": "ticket",
+          "description": "Fuel surcharges and taxes are extra"
+        }
+      ],
+      "rules": {
+        "distance": "Required miles depend on the total distance of the whole award itinerary and the class of service.",
+        "first": "First Class is not available on Malaysia Airlines; on 2-class American Airlines and Alaska/Hawaiian flights, First is priced at Business miles."
+      },
+      "notes": [
+        "The price covers the whole itinerary: for a round trip the calculator doubles the distance and looks up one price.",
+        "No Premium Economy column is published."
+      ],
+      "effective": null,
+      "sources": [
+        {
+          "url": "https://www.jal.co.jp/en/jalmile/use/partner_air/oneworld/miles.html",
+          "title": "oneworld Award Tickets Chart - JAL Mileage Bank",
+          "retrieved": "2026-11-26",
+          "quality": "official"
+        }
+      ]
+    }
+  ]
+}

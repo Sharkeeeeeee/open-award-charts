@@ -1,0 +1,277 @@
+{
+  "$schema": "../schema/program.schema.json",
+  "id": "asia-miles",
+  "name": "Cathay Pacific Asia Miles",
+  "name_zh": "國泰航空 亞洲萬里通",
+  "currency": "miles",
+  "alliance": "oneworld",
+  "website": "https://www.cathaypacific.com/",
+  "charts": [
+    {
+      "pricing": "fixed",
+      "trip": "one_way",
+      "price_kind": "fixed",
+      "regions": {},
+      "award_types": {
+        "standard": {
+          "name": "Standard award"
+        },
+        "short1": {
+          "name": "Standard award (Short, type 1)"
+        },
+        "short2": {
+          "name": "Standard award (Short, type 2)"
+        }
+      },
+      "verified": false,
+      "fees": [
+        {
+          "amount": null,
+          "currency": null,
+          "per": "ticket",
+          "description": "Taxes and carrier surcharges are extra"
+        }
+      ],
+      "distance_basis": "Miles flown (sector distance).",
+      "id": "cathay",
+      "name": "Flight awards on Cathay Pacific",
+      "carriers": [
+        "CX"
+      ],
+      "rows": [
+        {
+          "distance": [
+            1,
+            750
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 7000,
+            "premium_economy": 11000,
+            "business": 16000,
+            "first": null
+          }
+        },
+        {
+          "distance": [
+            751,
+            2750
+          ],
+          "award": "short1",
+          "miles": {
+            "economy": 9000,
+            "premium_economy": 18000,
+            "business": 27000,
+            "first": 43000
+          }
+        },
+        {
+          "distance": [
+            751,
+            2750
+          ],
+          "award": "short2",
+          "miles": {
+            "economy": 13000,
+            "premium_economy": 23000,
+            "business": 33000,
+            "first": 50000
+          }
+        },
+        {
+          "distance": [
+            2751,
+            5000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 20000,
+            "premium_economy": 39000,
+            "business": 60000,
+            "first": 90000
+          }
+        },
+        {
+          "distance": [
+            5001,
+            7500
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 52000,
+            "business": 91000,
+            "first": 125000
+          }
+        },
+        {
+          "distance": [
+            7501,
+            null
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 38000,
+            "premium_economy": 78000,
+            "business": 119000,
+            "first": 160000
+          }
+        }
+      ],
+      "effective": "2026-05-01",
+      "rules": {
+        "short_type": "Short-haul (751–2,750 mi) has two price levels, type 1 and type 2, depending on the route; the source does not say which routes are which, so both are shown."
+      },
+      "notes": [
+        "Secondary source. Please help verify against cathaypacific.com.",
+        "Ultra-short First is not available.",
+        "Cathay's official Flight award charts page (flights.cathaypacific.com/en_HK/redeem-flights/flight-award-chart.html) now publishes only upgrade, companion and partner-eligibility tables; standard award miles are shown only in its booking search. Checked 2026-11-26."
+      ],
+      "sources": [
+        {
+          "url": "https://www.australianfrequentflyer.com.au/cathay-pacific-award-charts/",
+          "title": "Cathay's New Asia Miles Award Charts in 2026 (Australian Frequent Flyer, updated 2026-05-28)",
+          "retrieved": "2026-11-26",
+          "quality": "secondary",
+          "note": "Cathay removed most charts from its website; the official chart page renders by JavaScript and could not be read. Third-party tables are labelled unofficial."
+        },
+        {
+          "url": "https://flights.cathaypacific.com/en_HK/redeem-flights/flight-award-chart.html",
+          "title": "Flight awards charts | Cathay HK (no standard chart published)",
+          "retrieved": "2026-11-26",
+          "quality": "official",
+          "note": "Confirms the chart is not published; numbers are not from this page."
+        }
+      ]
+    },
+    {
+      "pricing": "fixed",
+      "trip": "one_way",
+      "price_kind": "fixed",
+      "regions": {},
+      "award_types": {
+        "standard": {
+          "name": "Standard award"
+        },
+        "short1": {
+          "name": "Standard award (Short, type 1)"
+        },
+        "short2": {
+          "name": "Standard award (Short, type 2)"
+        }
+      },
+      "verified": false,
+      "fees": [
+        {
+          "amount": null,
+          "currency": null,
+          "per": "ticket",
+          "description": "Taxes and carrier surcharges are extra"
+        }
+      ],
+      "distance_basis": "Miles flown (sector distance).",
+      "id": "oneworld-single",
+      "name": "Flight awards on one oneworld partner (or one partner plus Cathay)",
+      "carriers": "oneworld partner airlines",
+      "rows": [
+        {
+          "distance": [
+            1,
+            750
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 10000,
+            "premium_economy": 14000,
+            "business": 20000,
+            "first": 30000
+          }
+        },
+        {
+          "distance": [
+            751,
+            2750
+          ],
+          "award": "short1",
+          "miles": {
+            "economy": 15000,
+            "premium_economy": 25000,
+            "business": 33000,
+            "first": 53000
+          }
+        },
+        {
+          "distance": [
+            751,
+            2750
+          ],
+          "award": "short2",
+          "miles": {
+            "economy": 17500,
+            "premium_economy": 28000,
+            "business": 37000,
+            "first": 60000
+          }
+        },
+        {
+          "distance": [
+            2751,
+            5000
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 27000,
+            "premium_economy": 43000,
+            "business": 63000,
+            "first": 100000
+          }
+        },
+        {
+          "distance": [
+            5001,
+            7500
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 40000,
+            "premium_economy": 55000,
+            "business": 93000,
+            "first": 135000
+          }
+        },
+        {
+          "distance": [
+            7501,
+            null
+          ],
+          "award": "standard",
+          "miles": {
+            "economy": 47000,
+            "premium_economy": 80000,
+            "business": 120000,
+            "first": 170000
+          }
+        }
+      ],
+      "effective": "2026-05-01",
+      "rules": {
+        "short_type": "Short-haul has type 1 and type 2 levels depending on route; both are shown."
+      },
+      "notes": [
+        "Secondary source. Please help verify against cathaypacific.com.",
+        "The multi-carrier oneworld chart is not included yet.",
+        "Cathay's official Flight award charts page (flights.cathaypacific.com/en_HK/redeem-flights/flight-award-chart.html) now publishes only upgrade, companion and partner-eligibility tables; standard award miles are shown only in its booking search. Checked 2026-11-26.",
+        "Cathay announced adjustments to Airline Partners Awards from 5 January 2027."
+      ],
+      "sources": [
+        {
+          "url": "https://www.australianfrequentflyer.com.au/cathay-pacific-award-charts/",
+          "title": "Cathay's New Asia Miles Award Charts in 2026 (Australian Frequent Flyer, updated 2026-05-28)",
+          "retrieved": "2026-11-26",
+          "quality": "secondary",
+          "note": "Cathay removed most charts from its website; the official chart page renders by JavaScript and could not be read. Third-party tables are labelled unofficial."
+        }
+      ]
+    }
+  ]
+}

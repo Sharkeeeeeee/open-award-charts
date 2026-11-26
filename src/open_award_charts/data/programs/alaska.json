@@ -1,0 +1,1048 @@
+{
+  "$schema": "../schema/program.schema.json",
+  "id": "alaska",
+  "name": "Alaska Airlines Atmos Rewards",
+  "name_zh": "阿拉斯加航空 Atmos Rewards",
+  "currency": "points",
+  "alliance": "oneworld",
+  "website": "https://www.alaskaair.com/atmosrewards",
+  "charts": [
+    {
+      "id": "partner",
+      "name": "Partner award chart",
+      "pricing": "fixed",
+      "trip": "one_way",
+      "price_kind": "starting_at",
+      "carriers": "Partner airlines (any award that includes a partner-operated segment)",
+      "distance_basis": "Flight distance; the page does not say how multi-segment trips are measured.",
+      "regions": {
+        "americas": {
+          "name": "Americas",
+          "countries": [
+            "AI",
+            "AG",
+            "AR",
+            "AW",
+            "BB",
+            "BZ",
+            "BQ",
+            "BO",
+            "BR",
+            "CA",
+            "KY",
+            "CL",
+            "CO",
+            "CR",
+            "CU",
+            "CW",
+            "DM",
+            "DO",
+            "EC",
+            "SV",
+            "FK",
+            "GD",
+            "GP",
+            "GT",
+            "HT",
+            "HN",
+            "JM",
+            "MQ",
+            "MX",
+            "MS",
+            "NI",
+            "PA",
+            "PY",
+            "PE",
+            "PN",
+            "PR",
+            "BL",
+            "KN",
+            "LC",
+            "SX",
+            "MF",
+            "VC",
+            "GS",
+            "TK",
+            "TT",
+            "TC",
+            "US",
+            "UY",
+            "VI",
+            "VE",
+            "VG"
+          ]
+        },
+        "emea": {
+          "name": "Europe, Middle East, Africa",
+          "countries": [
+            "AL",
+            "DZ",
+            "AD",
+            "AO",
+            "AM",
+            "AT",
+            "AZ",
+            "BH",
+            "BY",
+            "BE",
+            "BJ",
+            "BA",
+            "BW",
+            "BG",
+            "BF",
+            "BI",
+            "CV",
+            "CF",
+            "TD",
+            "KM",
+            "CG",
+            "HR",
+            "CY",
+            "CZ",
+            "CI",
+            "DK",
+            "DJ",
+            "EG",
+            "GQ",
+            "ER",
+            "EE",
+            "ET",
+            "FO",
+            "FI",
+            "FR",
+            "GA",
+            "GM",
+            "GE",
+            "DE",
+            "GH",
+            "GI",
+            "GR",
+            "GN",
+            "GW",
+            "HU",
+            "IS",
+            "IR",
+            "IQ",
+            "IE",
+            "IL",
+            "IT",
+            "JO",
+            "KE",
+            "KW",
+            "LV",
+            "LB",
+            "LS",
+            "LR",
+            "LY",
+            "LI",
+            "LT",
+            "LU",
+            "MK",
+            "MG",
+            "MW",
+            "MT",
+            "MR",
+            "MU",
+            "YT",
+            "MD",
+            "MC",
+            "ME",
+            "MA",
+            "MZ",
+            "NA",
+            "NL",
+            "NE",
+            "NG",
+            "NO",
+            "OM",
+            "PL",
+            "PT",
+            "QA",
+            "RE",
+            "RO",
+            "RW",
+            "SM",
+            "ST",
+            "SA",
+            "SN",
+            "RS",
+            "SC",
+            "SL",
+            "SK",
+            "SI",
+            "SO",
+            "ZA",
+            "ES",
+            "SD",
+            "SZ",
+            "SE",
+            "CH",
+            "SY",
+            "TZ",
+            "TG",
+            "TN",
+            "TR",
+            "UG",
+            "UA",
+            "AE",
+            "GB",
+            "YE",
+            "ZM",
+            "ZW"
+          ]
+        },
+        "asia_pacific": {
+          "name": "Asia Pacific",
+          "countries": [
+            "AF",
+            "AS",
+            "AU",
+            "BD",
+            "BT",
+            "BN",
+            "KH",
+            "CK",
+            "FJ",
+            "PF",
+            "HK",
+            "IN",
+            "ID",
+            "JP",
+            "KZ",
+            "KI",
+            "KP",
+            "KR",
+            "KG",
+            "LA",
+            "MY",
+            "MV",
+            "MH",
+            "FM",
+            "MN",
+            "MM",
+            "NR",
+            "NP",
+            "NC",
+            "NZ",
+            "NU",
+            "MP",
+            "PK",
+            "PW",
+            "PG",
+            "CN",
+            "PH",
+            "SG",
+            "SB",
+            "LK",
+            "TW",
+            "TJ",
+            "TH",
+            "TL",
+            "TO",
+            "TM",
+            "TV",
+            "UZ",
+            "VU",
+            "VN",
+            "WF",
+            "WS"
+          ]
+        },
+        "us": {
+          "name": "United States",
+          "countries": [
+            "US"
+          ]
+        }
+      },
+      "award_types": {
+        "standard": {
+          "name": "Partner award (starting at)"
+        }
+      },
+      "rows": [
+        {
+          "between": [
+            "americas",
+            "americas"
+          ],
+          "distance": [
+            0,
+            700
+          ],
+          "miles": {
+            "economy": 4500,
+            "premium_economy": 6000,
+            "business": 9000,
+            "first": 13500
+          }
+        },
+        {
+          "between": [
+            "americas",
+            "americas"
+          ],
+          "distance": [
+            701,
+            1400
+          ],
+          "miles": {
+            "economy": 7500,
+            "premium_economy": 10000,
+            "business": 15000,
+            "first": 25000
+          }
+        },
+        {
+          "between": [
+            "americas",
+            "americas"
+          ],
+          "distance": [
+            1401,
+            2100
+          ],
+          "miles": {
+            "economy": 12500,
+            "premium_economy": 17500,
+            "business": 25000,
+            "first": 40000
+          }
+        },
+        {
+          "between": [
+            "americas",
+            "americas"
+          ],
+          "distance": [
+            2101,
+            4000
+          ],
+          "miles": {
+            "economy": 17500,
+            "premium_economy": 22500,
+            "business": 35000,
+            "first": 52500
+          }
+        },
+        {
+          "between": [
+            "americas",
+            "americas"
+          ],
+          "distance": [
+            4001,
+            6000
+          ],
+          "miles": {
+            "economy": 25000,
+            "premium_economy": 32500,
+            "business": 50000,
+            "first": 75000
+          }
+        },
+        {
+          "between": [
+            "americas",
+            "americas"
+          ],
+          "distance": [
+            6001,
+            null
+          ],
+          "miles": {
+            "economy": 30000,
+            "premium_economy": 40000,
+            "business": 60000,
+            "first": 90000
+          }
+        },
+        {
+          "between": [
+            "emea",
+            "emea"
+          ],
+          "distance": [
+            0,
+            1500
+          ],
+          "miles": {
+            "economy": 7500,
+            "premium_economy": 10000,
+            "business": 15000,
+            "first": 22500
+          }
+        },
+        {
+          "between": [
+            "us",
+            "emea"
+          ],
+          "distance": [
+            0,
+            1500
+          ],
+          "miles": {
+            "economy": 7500,
+            "premium_economy": 10000,
+            "business": 15000,
+            "first": 22500
+          }
+        },
+        {
+          "between": [
+            "emea",
+            "emea"
+          ],
+          "distance": [
+            1501,
+            3500
+          ],
+          "miles": {
+            "economy": 22500,
+            "premium_economy": 30000,
+            "business": 45000,
+            "first": 67500
+          }
+        },
+        {
+          "between": [
+            "us",
+            "emea"
+          ],
+          "distance": [
+            1501,
+            3500
+          ],
+          "miles": {
+            "economy": 22500,
+            "premium_economy": 30000,
+            "business": 45000,
+            "first": 67500
+          }
+        },
+        {
+          "between": [
+            "emea",
+            "emea"
+          ],
+          "distance": [
+            3501,
+            5000
+          ],
+          "miles": {
+            "economy": 27500,
+            "premium_economy": 35000,
+            "business": 55000,
+            "first": 82500
+          }
+        },
+        {
+          "between": [
+            "us",
+            "emea"
+          ],
+          "distance": [
+            3501,
+            5000
+          ],
+          "miles": {
+            "economy": 27500,
+            "premium_economy": 35000,
+            "business": 55000,
+            "first": 82500
+          }
+        },
+        {
+          "between": [
+            "emea",
+            "emea"
+          ],
+          "distance": [
+            5001,
+            7000
+          ],
+          "miles": {
+            "economy": 35000,
+            "premium_economy": 45000,
+            "business": 70000,
+            "first": 105000
+          }
+        },
+        {
+          "between": [
+            "us",
+            "emea"
+          ],
+          "distance": [
+            5001,
+            7000
+          ],
+          "miles": {
+            "economy": 35000,
+            "premium_economy": 45000,
+            "business": 70000,
+            "first": 105000
+          }
+        },
+        {
+          "between": [
+            "emea",
+            "emea"
+          ],
+          "distance": [
+            7001,
+            10000
+          ],
+          "miles": {
+            "economy": 42500,
+            "premium_economy": 55000,
+            "business": 85000,
+            "first": 130000
+          }
+        },
+        {
+          "between": [
+            "us",
+            "emea"
+          ],
+          "distance": [
+            7001,
+            10000
+          ],
+          "miles": {
+            "economy": 42500,
+            "premium_economy": 55000,
+            "business": 85000,
+            "first": 130000
+          }
+        },
+        {
+          "between": [
+            "emea",
+            "emea"
+          ],
+          "distance": [
+            10001,
+            null
+          ],
+          "miles": {
+            "economy": 55000,
+            "premium_economy": 72500,
+            "business": 110000,
+            "first": 165000
+          }
+        },
+        {
+          "between": [
+            "us",
+            "emea"
+          ],
+          "distance": [
+            10001,
+            null
+          ],
+          "miles": {
+            "economy": 55000,
+            "premium_economy": 72500,
+            "business": 110000,
+            "first": 165000
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "asia_pacific"
+          ],
+          "distance": [
+            0,
+            1500
+          ],
+          "miles": {
+            "economy": 7500,
+            "premium_economy": 10000,
+            "business": 15000,
+            "first": 22500
+          }
+        },
+        {
+          "between": [
+            "us",
+            "asia_pacific"
+          ],
+          "distance": [
+            0,
+            1500
+          ],
+          "miles": {
+            "economy": 7500,
+            "premium_economy": 10000,
+            "business": 15000,
+            "first": 22500
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "emea"
+          ],
+          "distance": [
+            0,
+            1500
+          ],
+          "miles": {
+            "economy": 7500,
+            "premium_economy": 10000,
+            "business": 15000,
+            "first": 22500
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "asia_pacific"
+          ],
+          "distance": [
+            1501,
+            3000
+          ],
+          "miles": {
+            "economy": 25000,
+            "premium_economy": 32500,
+            "business": 50000,
+            "first": 75000
+          }
+        },
+        {
+          "between": [
+            "us",
+            "asia_pacific"
+          ],
+          "distance": [
+            1501,
+            3000
+          ],
+          "miles": {
+            "economy": 25000,
+            "premium_economy": 32500,
+            "business": 50000,
+            "first": 75000
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "emea"
+          ],
+          "distance": [
+            1501,
+            3000
+          ],
+          "miles": {
+            "economy": 25000,
+            "premium_economy": 32500,
+            "business": 50000,
+            "first": 75000
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "asia_pacific"
+          ],
+          "distance": [
+            3001,
+            5000
+          ],
+          "miles": {
+            "economy": 30000,
+            "premium_economy": 40000,
+            "business": 60000,
+            "first": 90000
+          }
+        },
+        {
+          "between": [
+            "us",
+            "asia_pacific"
+          ],
+          "distance": [
+            3001,
+            5000
+          ],
+          "miles": {
+            "economy": 30000,
+            "premium_economy": 40000,
+            "business": 60000,
+            "first": 90000
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "emea"
+          ],
+          "distance": [
+            3001,
+            5000
+          ],
+          "miles": {
+            "economy": 30000,
+            "premium_economy": 40000,
+            "business": 60000,
+            "first": 90000
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "asia_pacific"
+          ],
+          "distance": [
+            5001,
+            7000
+          ],
+          "miles": {
+            "economy": 37500,
+            "premium_economy": 50000,
+            "business": 75000,
+            "first": 110000
+          }
+        },
+        {
+          "between": [
+            "us",
+            "asia_pacific"
+          ],
+          "distance": [
+            5001,
+            7000
+          ],
+          "miles": {
+            "economy": 37500,
+            "premium_economy": 50000,
+            "business": 75000,
+            "first": 110000
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "emea"
+          ],
+          "distance": [
+            5001,
+            7000
+          ],
+          "miles": {
+            "economy": 37500,
+            "premium_economy": 50000,
+            "business": 75000,
+            "first": 110000
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "asia_pacific"
+          ],
+          "distance": [
+            7001,
+            10000
+          ],
+          "miles": {
+            "economy": 42500,
+            "premium_economy": 55000,
+            "business": 85000,
+            "first": 130000
+          }
+        },
+        {
+          "between": [
+            "us",
+            "asia_pacific"
+          ],
+          "distance": [
+            7001,
+            10000
+          ],
+          "miles": {
+            "economy": 42500,
+            "premium_economy": 55000,
+            "business": 85000,
+            "first": 130000
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "emea"
+          ],
+          "distance": [
+            7001,
+            10000
+          ],
+          "miles": {
+            "economy": 42500,
+            "premium_economy": 55000,
+            "business": 85000,
+            "first": 130000
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "asia_pacific"
+          ],
+          "distance": [
+            10001,
+            null
+          ],
+          "miles": {
+            "economy": 65000,
+            "premium_economy": 85000,
+            "business": 130000,
+            "first": 195000
+          }
+        },
+        {
+          "between": [
+            "us",
+            "asia_pacific"
+          ],
+          "distance": [
+            10001,
+            null
+          ],
+          "miles": {
+            "economy": 65000,
+            "premium_economy": 85000,
+            "business": 130000,
+            "first": 195000
+          }
+        },
+        {
+          "between": [
+            "asia_pacific",
+            "emea"
+          ],
+          "distance": [
+            10001,
+            null
+          ],
+          "miles": {
+            "economy": 65000,
+            "premium_economy": 85000,
+            "business": 130000,
+            "first": 195000
+          }
+        }
+      ],
+      "fees": [
+        {
+          "amount": 12.5,
+          "currency": "USD",
+          "per": "person, each way",
+          "description": "Partner award booking fee (nonrefundable)"
+        },
+        {
+          "amount": 5.6,
+          "currency": "USD",
+          "per": "person, each way",
+          "description": "Taxes and carrier fees start from this amount and vary by itinerary",
+          "minimum": true
+        }
+      ],
+      "rules": {
+        "mixed_cabin": "Priced at the award level of the highest cabin on any segment.",
+        "stopover": "One en-route stopover of up to 14 days per one-way on eligible international itineraries.",
+        "region": "US to Asia Pacific and Asia Pacific to EMEA use the Asia Pacific chart; US to EMEA uses the EMEA chart. The page does not list Canada/Latin America to Asia or Europe."
+      },
+      "notes": [
+        "Every column is labelled 'starting at'. Alaska says actual prices may vary by city pair, partner pricing, demand and number of segments.",
+        "The chart does not itself say 'one-way'; the fees and stopover rules next to it are per one-way, so prices are treated as one-way.",
+        "Bands are printed as 'Less than 1,500', '1,501–3,000' ... '10,000 and above'; bands are stored as inclusive integer ranges."
+      ],
+      "effective": null,
+      "sources": [
+        {
+          "url": "https://www.alaskaair.com/atmosrewards/content/use-points/award-charts",
+          "title": "Atmos Rewards award charts",
+          "retrieved": "2026-11-26",
+          "quality": "official"
+        }
+      ]
+    },
+    {
+      "id": "alaska-hawaiian",
+      "name": "Alaska and Hawaiian award chart (North American awards)",
+      "pricing": "fixed",
+      "trip": "one_way",
+      "price_kind": "starting_at",
+      "carriers": [
+        "AS",
+        "HA"
+      ],
+      "regions": {
+        "americas": {
+          "name": "Americas",
+          "countries": [
+            "AI",
+            "AG",
+            "AR",
+            "AW",
+            "BB",
+            "BZ",
+            "BQ",
+            "BO",
+            "BR",
+            "CA",
+            "KY",
+            "CL",
+            "CO",
+            "CR",
+            "CU",
+            "CW",
+            "DM",
+            "DO",
+            "EC",
+            "SV",
+            "FK",
+            "GD",
+            "GP",
+            "GT",
+            "HT",
+            "HN",
+            "JM",
+            "MQ",
+            "MX",
+            "MS",
+            "NI",
+            "PA",
+            "PY",
+            "PE",
+            "PN",
+            "PR",
+            "BL",
+            "KN",
+            "LC",
+            "SX",
+            "MF",
+            "VC",
+            "GS",
+            "TK",
+            "TT",
+            "TC",
+            "US",
+            "UY",
+            "VI",
+            "VE",
+            "VG"
+          ]
+        }
+      },
+      "award_types": {
+        "standard": {
+          "name": "Alaska/Hawaiian award (starting at)"
+        }
+      },
+      "rows": [
+        {
+          "between": [
+            "americas",
+            "americas"
+          ],
+          "distance": [
+            0,
+            700
+          ],
+          "miles": {
+            "economy": 4500,
+            "first": 15000
+          }
+        },
+        {
+          "between": [
+            "americas",
+            "americas"
+          ],
+          "distance": [
+            701,
+            1400
+          ],
+          "miles": {
+            "economy": 7500,
+            "first": 25000
+          }
+        },
+        {
+          "between": [
+            "americas",
+            "americas"
+          ],
+          "distance": [
+            1401,
+            2100
+          ],
+          "miles": {
+            "economy": 10000,
+            "first": 25000
+          }
+        },
+        {
+          "between": [
+            "americas",
+            "americas"
+          ],
+          "distance": [
+            2101,
+            3500
+          ],
+          "miles": {
+            "economy": 12500,
+            "first": 30000
+          }
+        },
+        {
+          "between": [
+            "americas",
+            "americas"
+          ],
+          "distance": [
+            3501,
+            null
+          ],
+          "miles": {
+            "economy": 20000,
+            "first": 60000
+          }
+        }
+      ],
+      "fees": [
+        {
+          "amount": 5.6,
+          "currency": "USD",
+          "per": "person, each way",
+          "description": "Taxes and carrier fees start from this amount",
+          "minimum": true
+        }
+      ],
+      "rules": {
+        "mixed_cabin": "Priced at the highest cabin on any segment."
+      },
+      "notes": [
+        "Applies to awards wholly on Alaska Airlines or Hawaiian Airlines. Multi-segment itineraries may price higher.",
+        "The page titles this chart 'North American awards'; it is applied here to routes within the Americas only."
+      ],
+      "effective": null,
+      "sources": [
+        {
+          "url": "https://www.alaskaair.com/atmosrewards/content/use-points/award-charts",
+          "title": "Atmos Rewards award charts",
+          "retrieved": "2026-11-26",
+          "quality": "official"
+        }
+      ]
+    }
+  ]
+}

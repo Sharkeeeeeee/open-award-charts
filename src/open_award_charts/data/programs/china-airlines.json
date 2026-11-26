@@ -1,0 +1,564 @@
+{
+  "$schema": "../schema/program.schema.json",
+  "id": "china-airlines",
+  "name": "China Airlines Dynasty Flyer",
+  "name_zh": "中華航空 華夏會員",
+  "currency": "miles",
+  "alliance": "SkyTeam",
+  "website": "https://www.china-airlines.com/",
+  "charts": [
+    {
+      "id": "ci-international",
+      "name": "International reward tickets on China Airlines / Mandarin Airlines",
+      "pricing": "tiered",
+      "trip": "round_trip",
+      "one_way_ratio": 0.5,
+      "price_kind": "fixed",
+      "carriers": [
+        "CI",
+        "AE"
+      ],
+      "regions": {
+        "taiwan": {
+          "name": "Taiwan",
+          "countries": [
+            "TW"
+          ]
+        },
+        "asia1": {
+          "name": "Asia (1): Hong Kong, Xiamen, Fuzhou",
+          "airports": [
+            "HKG",
+            "XMN",
+            "FOC"
+          ]
+        },
+        "asia3": {
+          "name": "Asia (3): Tokyo, Osaka, Sapporo, Seoul, Bangkok, Chiang Mai, Penang, Bali, Palau, Yangon",
+          "airports": [
+            "HND",
+            "NRT",
+            "KIX",
+            "ITM",
+            "CTS",
+            "ICN",
+            "GMP",
+            "BKK",
+            "CNX",
+            "PEN",
+            "DPS",
+            "ROR",
+            "RGN"
+          ]
+        },
+        "asia": {
+          "name": "Asia",
+          "countries": [
+            "TW",
+            "JP",
+            "KR",
+            "CN",
+            "HK",
+            "MO",
+            "PH",
+            "TH",
+            "VN",
+            "MY",
+            "SG",
+            "ID",
+            "KH",
+            "MM",
+            "PW",
+            "GU",
+            "IN"
+          ]
+        },
+        "australia": {
+          "name": "Australia",
+          "countries": [
+            "AU"
+          ]
+        },
+        "new_zealand": {
+          "name": "New Zealand",
+          "countries": [
+            "NZ"
+          ]
+        },
+        "anz": {
+          "name": "Australia / New Zealand",
+          "countries": [
+            "AU",
+            "NZ"
+          ]
+        },
+        "new_york": {
+          "name": "New York",
+          "airports": [
+            "JFK",
+            "EWR",
+            "LGA"
+          ]
+        },
+        "north_america": {
+          "name": "North America",
+          "countries": [
+            "US",
+            "CA"
+          ]
+        },
+        "europe": {
+          "name": "Europe",
+          "countries": [
+            "AL",
+            "AD",
+            "AT",
+            "BY",
+            "BE",
+            "BA",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FO",
+            "FI",
+            "FR",
+            "DE",
+            "GI",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "XK",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "MD",
+            "MC",
+            "ME",
+            "NL",
+            "MK",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SM",
+            "RS",
+            "SK",
+            "SI",
+            "ES",
+            "SE",
+            "CH",
+            "UA",
+            "GB",
+            "VA"
+          ]
+        }
+      },
+      "award_types": {
+        "available": {
+          "name": "Available 充足"
+        },
+        "limited": {
+          "name": "Limited 有限"
+        },
+        "waitlist": {
+          "name": "Last seats / Waitlist 稀少/候補"
+        }
+      },
+      "rows": [
+        {
+          "label": "Taiwan – Asia (1)",
+          "between": [
+            "taiwan",
+            "asia1"
+          ],
+          "award": "available",
+          "miles": {
+            "economy": 18000,
+            "premium_economy": null,
+            "business": 50000
+          }
+        },
+        {
+          "label": "Taiwan – Asia (1)",
+          "between": [
+            "taiwan",
+            "asia1"
+          ],
+          "award": "limited",
+          "miles": {
+            "economy": 19000,
+            "premium_economy": null,
+            "business": 50000
+          }
+        },
+        {
+          "label": "Taiwan – Asia (1)",
+          "between": [
+            "taiwan",
+            "asia1"
+          ],
+          "award": "waitlist",
+          "miles": {
+            "economy": 20000,
+            "premium_economy": null,
+            "business": 60000
+          }
+        },
+        {
+          "label": "Taiwan – Asia (3)",
+          "between": [
+            "taiwan",
+            "asia3"
+          ],
+          "award": "available",
+          "miles": {
+            "economy": 35000,
+            "premium_economy": 40000,
+            "business": 60000
+          }
+        },
+        {
+          "label": "Taiwan – Asia (3)",
+          "between": [
+            "taiwan",
+            "asia3"
+          ],
+          "award": "limited",
+          "miles": {
+            "economy": 38000,
+            "premium_economy": 50000,
+            "business": 75000
+          }
+        },
+        {
+          "label": "Taiwan – Asia (3)",
+          "between": [
+            "taiwan",
+            "asia3"
+          ],
+          "award": "waitlist",
+          "miles": {
+            "economy": 40000,
+            "premium_economy": 60000,
+            "business": 90000
+          }
+        },
+        {
+          "label": "Taiwan – Asia (2)",
+          "between": [
+            "taiwan",
+            "asia"
+          ],
+          "award": "available",
+          "miles": {
+            "economy": 30000,
+            "premium_economy": 40000,
+            "business": 55000
+          }
+        },
+        {
+          "label": "Taiwan – Asia (2)",
+          "between": [
+            "taiwan",
+            "asia"
+          ],
+          "award": "limited",
+          "miles": {
+            "economy": 32000,
+            "premium_economy": 50000,
+            "business": 70000
+          }
+        },
+        {
+          "label": "Taiwan – Asia (2)",
+          "between": [
+            "taiwan",
+            "asia"
+          ],
+          "award": "waitlist",
+          "miles": {
+            "economy": 35000,
+            "premium_economy": 60000,
+            "business": 80000
+          }
+        },
+        {
+          "label": "Within Asia",
+          "between": [
+            "asia",
+            "asia"
+          ],
+          "award": "available",
+          "miles": {
+            "economy": 35000,
+            "premium_economy": 40000,
+            "business": 60000
+          }
+        },
+        {
+          "label": "Within Asia",
+          "between": [
+            "asia",
+            "asia"
+          ],
+          "award": "limited",
+          "miles": {
+            "economy": 38000,
+            "premium_economy": 50000,
+            "business": 75000
+          }
+        },
+        {
+          "label": "Within Asia",
+          "between": [
+            "asia",
+            "asia"
+          ],
+          "award": "waitlist",
+          "miles": {
+            "economy": 40000,
+            "premium_economy": 60000,
+            "business": 90000
+          }
+        },
+        {
+          "label": "Australia – New Zealand",
+          "between": [
+            "australia",
+            "new_zealand"
+          ],
+          "award": "available",
+          "miles": {
+            "economy": 30000,
+            "premium_economy": 40000,
+            "business": 60000
+          }
+        },
+        {
+          "label": "Australia – New Zealand",
+          "between": [
+            "australia",
+            "new_zealand"
+          ],
+          "award": "limited",
+          "miles": {
+            "economy": 35000,
+            "premium_economy": 50000,
+            "business": 75000
+          }
+        },
+        {
+          "label": "Australia – New Zealand",
+          "between": [
+            "australia",
+            "new_zealand"
+          ],
+          "award": "waitlist",
+          "miles": {
+            "economy": 40000,
+            "premium_economy": 60000,
+            "business": 90000
+          }
+        },
+        {
+          "label": "Asia – Australia/New Zealand",
+          "between": [
+            "asia",
+            "anz"
+          ],
+          "award": "available",
+          "miles": {
+            "economy": 80000,
+            "premium_economy": 110000,
+            "business": 150000
+          }
+        },
+        {
+          "label": "Asia – Australia/New Zealand",
+          "between": [
+            "asia",
+            "anz"
+          ],
+          "award": "limited",
+          "miles": {
+            "economy": 90000,
+            "premium_economy": 120000,
+            "business": 170000
+          }
+        },
+        {
+          "label": "Asia – Australia/New Zealand",
+          "between": [
+            "asia",
+            "anz"
+          ],
+          "award": "waitlist",
+          "miles": {
+            "economy": 105000,
+            "premium_economy": 130000,
+            "business": 190000
+          }
+        },
+        {
+          "label": "Asia – New York",
+          "between": [
+            "asia",
+            "new_york"
+          ],
+          "award": "available",
+          "miles": {
+            "economy": 90000,
+            "premium_economy": 120000,
+            "business": 160000
+          }
+        },
+        {
+          "label": "Asia – New York",
+          "between": [
+            "asia",
+            "new_york"
+          ],
+          "award": "limited",
+          "miles": {
+            "economy": 100000,
+            "premium_economy": 145000,
+            "business": 190000
+          }
+        },
+        {
+          "label": "Asia – New York",
+          "between": [
+            "asia",
+            "new_york"
+          ],
+          "award": "waitlist",
+          "miles": {
+            "economy": 110000,
+            "premium_economy": 160000,
+            "business": 210000
+          }
+        },
+        {
+          "label": "Asia – North America",
+          "between": [
+            "asia",
+            "north_america"
+          ],
+          "award": "available",
+          "miles": {
+            "economy": 80000,
+            "premium_economy": 120000,
+            "business": 160000
+          }
+        },
+        {
+          "label": "Asia – North America",
+          "between": [
+            "asia",
+            "north_america"
+          ],
+          "award": "limited",
+          "miles": {
+            "economy": 90000,
+            "premium_economy": 135000,
+            "business": 180000
+          }
+        },
+        {
+          "label": "Asia – North America",
+          "between": [
+            "asia",
+            "north_america"
+          ],
+          "award": "waitlist",
+          "miles": {
+            "economy": 105000,
+            "premium_economy": 150000,
+            "business": 200000
+          }
+        },
+        {
+          "label": "Asia – Europe",
+          "between": [
+            "asia",
+            "europe"
+          ],
+          "award": "available",
+          "miles": {
+            "economy": 90000,
+            "premium_economy": 120000,
+            "business": 160000
+          }
+        },
+        {
+          "label": "Asia – Europe",
+          "between": [
+            "asia",
+            "europe"
+          ],
+          "award": "limited",
+          "miles": {
+            "economy": 105000,
+            "premium_economy": 130000,
+            "business": 190000
+          }
+        },
+        {
+          "label": "Asia – Europe",
+          "between": [
+            "asia",
+            "europe"
+          ],
+          "award": "waitlist",
+          "miles": {
+            "economy": 110000,
+            "premium_economy": 140000,
+            "business": 210000
+          }
+        }
+      ],
+      "fees": [
+        {
+          "amount": null,
+          "currency": null,
+          "per": "ticket",
+          "description": "Booking service charge on international reward tickets (amount not published on the chart page); taxes and surcharges extra"
+        }
+      ],
+      "rules": {
+        "one_way": "One-way is 50% of the round-trip miles.",
+        "levels": "The website shows the level (Available / Limited / Last-Waitlist) for each flight based on real-time award seat availability. Branch-office and open-jaw bookings are charged at the Last/Waitlist level.",
+        "multi_sector": "With several sectors, the sector with the highest required mileage level sets the price for the whole journey.",
+        "mixed_cabin": "If an itinerary mixes cabins, the higher cabin's miles apply."
+      },
+      "notes": [
+        "Asia (2) is every other Northeast Asia, Southeast Asia and mainland China point not listed in Asia (1) or Asia (3).",
+        "The 'Asia' region here is the set of countries China Airlines groups as Northeast Asia, Southeast Asia (including Delhi and Guam) and Mainland China (including Hong Kong); maintainers mapped it to country codes.",
+        "Taiwan – Asia (1) Premium Economy is shown as '-' (not offered).",
+        "New York is a separate row on the chart; mapped here to JFK/EWR/LGA."
+      ],
+      "effective": "2026-09-16",
+      "sources": [
+        {
+          "url": "https://cms-externalcontent-prod.s3.ap-northeast-1.amazonaws.com/ci/Member/Announcement/RT-zh.pdf",
+          "title": "酬賓機票兌換標準調整公告 (award ticket redemption standard adjustment, effective 2026-09-16)",
+          "retrieved": "2026-11-26",
+          "quality": "official"
+        },
+        {
+          "url": "https://www.china-airlines.com/us/en/member/miles/redeem/reward-ticket.html",
+          "title": "Reward ticket",
+          "retrieved": "2026-11-26",
+          "quality": "official"
+        }
+      ]
+    }
+  ]
+}

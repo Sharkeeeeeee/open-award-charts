@@ -1,0 +1,1181 @@
+{
+  "$schema": "../schema/program.schema.json",
+  "id": "ana",
+  "name": "ANA Mileage Club",
+  "name_zh": "全日空 ANA Mileage Club",
+  "currency": "miles",
+  "alliance": "Star Alliance",
+  "website": "https://www.ana.co.jp/en/jp/amc/",
+  "charts": [
+    {
+      "id": "ana-international",
+      "name": "ANA International Flight Awards (ANA-operated)",
+      "pricing": "fixed",
+      "trip": "round_trip",
+      "one_way_ratio": 0.5,
+      "price_kind": "fixed",
+      "carriers": [
+        "NH"
+      ],
+      "regions": {
+        "z1": {
+          "name": "Zone 1 Japan",
+          "countries": [
+            "JP"
+          ]
+        },
+        "z2": {
+          "name": "Zone 2 Seoul, Vladivostok",
+          "airports": [
+            "ICN",
+            "GMP",
+            "VVO"
+          ]
+        },
+        "z3": {
+          "name": "Zone 3 Asia 1",
+          "airports": [
+            "PEK",
+            "PKX",
+            "DLC",
+            "SHE",
+            "TAO",
+            "PVG",
+            "SHA",
+            "HGH",
+            "CAN",
+            "XMN",
+            "TFU",
+            "CTU",
+            "WUH",
+            "SZX",
+            "HKG",
+            "TPE",
+            "TSA",
+            "MNL"
+          ]
+        },
+        "z4": {
+          "name": "Zone 4 Asia 2",
+          "airports": [
+            "SIN",
+            "BKK",
+            "SGN",
+            "RGN",
+            "CGK",
+            "BOM",
+            "DEL",
+            "HAN",
+            "KUL",
+            "KTI",
+            "MAA"
+          ]
+        },
+        "z5": {
+          "name": "Zone 5 Hawaii",
+          "airports": [
+            "HNL"
+          ]
+        },
+        "z6": {
+          "name": "Zone 6 North America",
+          "airports": [
+            "LAX",
+            "SFO",
+            "SEA",
+            "SJC",
+            "IAD",
+            "JFK",
+            "ORD",
+            "IAH",
+            "YVR",
+            "MEX"
+          ]
+        },
+        "z7": {
+          "name": "Zone 7 Europe",
+          "airports": [
+            "LHR",
+            "CDG",
+            "FRA",
+            "MUC",
+            "DUS",
+            "BRU",
+            "VIE",
+            "MXP",
+            "ARN",
+            "IST"
+          ]
+        },
+        "z10": {
+          "name": "Zone 10 Oceania",
+          "airports": [
+            "SYD",
+            "PER"
+          ]
+        }
+      },
+      "award_types": {
+        "standard": {
+          "name": "ANA award"
+        }
+      },
+      "seasons": {
+        "low": {
+          "name": "Low season"
+        },
+        "regular": {
+          "name": "Regular season"
+        },
+        "high": {
+          "name": "High season"
+        }
+      },
+      "rows": [
+        {
+          "between": [
+            "z1",
+            "z2"
+          ],
+          "season": "low",
+          "miles": {
+            "economy": 12000,
+            "business": 36000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z2"
+          ],
+          "season": "regular",
+          "miles": {
+            "economy": 15000,
+            "business": 41000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z2"
+          ],
+          "season": "high",
+          "miles": {
+            "economy": 24000,
+            "business": 50000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z3"
+          ],
+          "season": "low",
+          "miles": {
+            "economy": 17000,
+            "premium_economy": 30000,
+            "business": 48000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z3"
+          ],
+          "season": "regular",
+          "miles": {
+            "economy": 20000,
+            "premium_economy": 33000,
+            "business": 53000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z3"
+          ],
+          "season": "high",
+          "miles": {
+            "economy": 30000,
+            "premium_economy": 47000,
+            "business": 65000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z4"
+          ],
+          "season": "low",
+          "miles": {
+            "economy": 30000,
+            "premium_economy": 46000,
+            "business": 80000,
+            "first": 115000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z4"
+          ],
+          "season": "regular",
+          "miles": {
+            "economy": 35000,
+            "premium_economy": 51000,
+            "business": 85000,
+            "first": 120000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z4"
+          ],
+          "season": "high",
+          "miles": {
+            "economy": 50000,
+            "premium_economy": 71000,
+            "business": 95000,
+            "first": 171000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z5"
+          ],
+          "season": "low",
+          "miles": {
+            "economy": 35000,
+            "premium_economy": 53000,
+            "business": 80000,
+            "first": 120000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z5"
+          ],
+          "season": "regular",
+          "miles": {
+            "economy": 40000,
+            "premium_economy": 58000,
+            "business": 85000,
+            "first": 140000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z5"
+          ],
+          "season": "high",
+          "miles": {
+            "economy": 65000,
+            "premium_economy": 88000,
+            "business": 135000,
+            "first": 240000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z6"
+          ],
+          "season": "low",
+          "miles": {
+            "economy": 40000,
+            "premium_economy": 62000,
+            "business": 100000,
+            "first": 150000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z6"
+          ],
+          "season": "regular",
+          "miles": {
+            "economy": 50000,
+            "premium_economy": 72000,
+            "business": 105000,
+            "first": 170000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z6"
+          ],
+          "season": "high",
+          "miles": {
+            "economy": 72000,
+            "premium_economy": 101000,
+            "business": 165000,
+            "first": 300000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z7"
+          ],
+          "season": "low",
+          "miles": {
+            "economy": 45000,
+            "premium_economy": 67000,
+            "business": 110000,
+            "first": 165000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z7"
+          ],
+          "season": "regular",
+          "miles": {
+            "economy": 55000,
+            "premium_economy": 77000,
+            "business": 115000,
+            "first": 190000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z7"
+          ],
+          "season": "high",
+          "miles": {
+            "economy": 78000,
+            "premium_economy": 107000,
+            "business": 180000,
+            "first": 330000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z10"
+          ],
+          "season": "low",
+          "miles": {
+            "economy": 37000,
+            "premium_economy": 54000,
+            "business": 80000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z10"
+          ],
+          "season": "regular",
+          "miles": {
+            "economy": 45000,
+            "premium_economy": 62000,
+            "business": 90000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z10"
+          ],
+          "season": "high",
+          "miles": {
+            "economy": 65000,
+            "premium_economy": 88000,
+            "business": 135000
+          }
+        },
+        {
+          "between": [
+            "z3",
+            "z4"
+          ],
+          "season": "low",
+          "miles": {
+            "economy": 40000,
+            "premium_economy": 55000,
+            "business": 95000,
+            "first": 145000
+          }
+        },
+        {
+          "between": [
+            "z3",
+            "z4"
+          ],
+          "season": "regular",
+          "miles": {
+            "economy": 45000,
+            "premium_economy": 60000,
+            "business": 99000,
+            "first": 150000
+          }
+        },
+        {
+          "between": [
+            "z3",
+            "z4"
+          ],
+          "season": "high",
+          "miles": {
+            "economy": 64000,
+            "premium_economy": 80000,
+            "business": 111000,
+            "first": 201000
+          }
+        },
+        {
+          "between": [
+            "z2",
+            "z3"
+          ],
+          "season": "low",
+          "miles": {
+            "economy": 27000
+          }
+        },
+        {
+          "between": [
+            "z2",
+            "z3"
+          ],
+          "season": "regular",
+          "miles": {
+            "economy": 30000
+          }
+        },
+        {
+          "between": [
+            "z2",
+            "z3"
+          ],
+          "season": "high",
+          "miles": {
+            "economy": 44000
+          }
+        }
+      ],
+      "fees": [
+        {
+          "amount": 70,
+          "currency": "USD",
+          "per": "ticket",
+          "description": "ANA says at least USD 70 (as of February 2015) in taxes, fees and fuel surcharge is payable",
+          "minimum": true
+        }
+      ],
+      "rules": {
+        "one_way": "One-way awards are available for tickets issued from June 24, 2025. ANA's one-way figures are half of the round-trip figures.",
+        "season": "Price depends on the season of each flight's date (L/R/H); seasons differ by zone (calendars A/B/C on the source page).",
+        "stopover": "No stopovers on one-way itineraries; one transfer in Japan allowed."
+      },
+      "notes": [
+        "Values are the revised figures for awards reserved/issued from June 24, 2025.",
+        "Zones are defined by city on this chart; maintainers mapped cities to airports (Phnom Penh is now served by Techo International, KTI).",
+        "Only routes whose figures were verified are included so far (Japan to every zone, Asia 1 – Asia 2, Seoul – Asia 1 economy). Other zone pairs: contributions welcome."
+      ],
+      "effective": "2025-06-24",
+      "sources": [
+        {
+          "url": "https://www.ana.co.jp/en/ph/amc/international-flight-awards/",
+          "title": "ANA International Flight Awards (valid for tickets issued on or after June 24, 2025)",
+          "retrieved": "2026-11-26",
+          "quality": "official"
+        }
+      ]
+    },
+    {
+      "id": "partner",
+      "name": "Partner Flight Awards (Star Alliance and other partners)",
+      "pricing": "fixed",
+      "trip": "round_trip",
+      "one_way_ratio": null,
+      "price_kind": "fixed",
+      "carriers": "Star Alliance member and ANA partner airlines (not ANA-operated)",
+      "regions": {
+        "z1": {
+          "name": "Zone 1 Japan",
+          "countries": [
+            "JP"
+          ]
+        },
+        "z2": {
+          "name": "Zone 2 South Korea, Russia 1",
+          "countries": [
+            "KR"
+          ],
+          "subdivisions": [
+            [
+              "RU",
+              "Primorskiy"
+            ],
+            [
+              "RU",
+              "Primorsky Krai"
+            ]
+          ]
+        },
+        "z3": {
+          "name": "Zone 3 Asia 1",
+          "countries": [
+            "GU",
+            "TW",
+            "CN",
+            "PH",
+            "HK",
+            "MO"
+          ]
+        },
+        "z4": {
+          "name": "Zone 4 Asia 2, Russia 3",
+          "countries": [
+            "AF",
+            "IO",
+            "IN",
+            "ID",
+            "UZ",
+            "KZ",
+            "KH",
+            "KG",
+            "SG",
+            "LK",
+            "TH",
+            "TJ",
+            "TM",
+            "NP",
+            "PK",
+            "BD",
+            "TL",
+            "BT",
+            "BN",
+            "VN",
+            "MY",
+            "MM",
+            "MV",
+            "MN",
+            "LA"
+          ]
+        },
+        "z5": {
+          "name": "Zone 5 Hawaii",
+          "subdivisions": [
+            [
+              "US",
+              "Hawaii"
+            ]
+          ]
+        },
+        "z6": {
+          "name": "Zone 6 North America",
+          "countries": [
+            "US",
+            "CA",
+            "MX"
+          ],
+          "exclude_subdivisions": [
+            [
+              "US",
+              "Hawaii"
+            ]
+          ]
+        },
+        "z7": {
+          "name": "Zone 7 Europe, Russia 2",
+          "countries": [
+            "AD",
+            "AL",
+            "AT",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "DZ",
+            "EE",
+            "ES",
+            "FI",
+            "FO",
+            "FR",
+            "GB",
+            "GI",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IS",
+            "IT",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MA",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "SE",
+            "SI",
+            "SK",
+            "SM",
+            "TN",
+            "TR",
+            "UA",
+            "VA",
+            "XK"
+          ]
+        },
+        "z8": {
+          "name": "Zone 8 Africa, Middle East",
+          "countries": [
+            "AE",
+            "IL",
+            "IR",
+            "EG",
+            "SA",
+            "ZA",
+            "JO",
+            "LB",
+            "QA",
+            "KW",
+            "BH",
+            "OM",
+            "ET",
+            "KE",
+            "NG"
+          ]
+        },
+        "z10": {
+          "name": "Zone 10 Oceania, Micronesia",
+          "countries": [
+            "AU",
+            "NZ",
+            "MP",
+            "FJ",
+            "PF",
+            "NC",
+            "PG",
+            "FM",
+            "MH",
+            "PW"
+          ]
+        }
+      },
+      "award_types": {
+        "standard": {
+          "name": "Partner award (round trip)"
+        }
+      },
+      "rows": [
+        {
+          "between": [
+            "z1",
+            "z2"
+          ],
+          "miles": {
+            "economy": 15000,
+            "business": 30000,
+            "first": 45000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z3"
+          ],
+          "miles": {
+            "economy": 20000,
+            "business": 40000,
+            "first": 60000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z4"
+          ],
+          "miles": {
+            "economy": 35000,
+            "business": 60000,
+            "first": 105000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z5"
+          ],
+          "miles": {
+            "economy": 40000,
+            "business": 85000,
+            "first": 140000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z6"
+          ],
+          "miles": {
+            "economy": 50000,
+            "business": 110000,
+            "first": 170000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z7"
+          ],
+          "miles": {
+            "economy": 55000,
+            "business": 115000,
+            "first": 190000
+          }
+        },
+        {
+          "between": [
+            "z1",
+            "z10"
+          ],
+          "miles": {
+            "economy": 45000,
+            "business": 85000,
+            "first": 135000
+          }
+        },
+        {
+          "between": [
+            "z2",
+            "z2"
+          ],
+          "miles": {
+            "economy": 15000,
+            "business": 30000,
+            "first": 45000
+          }
+        },
+        {
+          "between": [
+            "z2",
+            "z3"
+          ],
+          "miles": {
+            "economy": 22000,
+            "business": 42000,
+            "first": 66000
+          }
+        },
+        {
+          "between": [
+            "z2",
+            "z4"
+          ],
+          "miles": {
+            "economy": 37000,
+            "business": 62000,
+            "first": 111000
+          }
+        },
+        {
+          "between": [
+            "z2",
+            "z5"
+          ],
+          "miles": {
+            "economy": 55000,
+            "business": 111000,
+            "first": 193000
+          }
+        },
+        {
+          "between": [
+            "z2",
+            "z6"
+          ],
+          "miles": {
+            "economy": 60000,
+            "business": 130000,
+            "first": 204000
+          }
+        },
+        {
+          "between": [
+            "z2",
+            "z7"
+          ],
+          "miles": {
+            "economy": 60000,
+            "business": 118000,
+            "first": 200000
+          }
+        },
+        {
+          "between": [
+            "z2",
+            "z8"
+          ],
+          "miles": {
+            "economy": 97000,
+            "business": 181000,
+            "first": 281000
+          }
+        },
+        {
+          "between": [
+            "z2",
+            "z10"
+          ],
+          "miles": {
+            "economy": 55000,
+            "business": 96000,
+            "first": 180000
+          }
+        },
+        {
+          "between": [
+            "z3",
+            "z3"
+          ],
+          "miles": {
+            "economy": 20000,
+            "business": 40000,
+            "first": 60000
+          }
+        },
+        {
+          "between": [
+            "z3",
+            "z4"
+          ],
+          "miles": {
+            "economy": 36000,
+            "business": 61000,
+            "first": 108000
+          }
+        },
+        {
+          "between": [
+            "z3",
+            "z5"
+          ],
+          "miles": {
+            "economy": 55000,
+            "business": 111000,
+            "first": 193000
+          }
+        },
+        {
+          "between": [
+            "z3",
+            "z6"
+          ],
+          "miles": {
+            "economy": 60000,
+            "business": 130000,
+            "first": 204000
+          }
+        },
+        {
+          "between": [
+            "z3",
+            "z7"
+          ],
+          "miles": {
+            "economy": 60000,
+            "business": 118000,
+            "first": 200000
+          }
+        },
+        {
+          "between": [
+            "z3",
+            "z8"
+          ],
+          "miles": {
+            "economy": 96000,
+            "business": 179000,
+            "first": 278000
+          }
+        },
+        {
+          "between": [
+            "z3",
+            "z10"
+          ],
+          "miles": {
+            "economy": 50000,
+            "business": 96000,
+            "first": 180000
+          }
+        },
+        {
+          "between": [
+            "z4",
+            "z4"
+          ],
+          "miles": {
+            "economy": 30000,
+            "business": 55000,
+            "first": 90000
+          }
+        },
+        {
+          "between": [
+            "z4",
+            "z5"
+          ],
+          "miles": {
+            "economy": 65000,
+            "business": 130000,
+            "first": 242000
+          }
+        },
+        {
+          "between": [
+            "z4",
+            "z6"
+          ],
+          "miles": {
+            "economy": 80000,
+            "business": 136000,
+            "first": 240000
+          }
+        },
+        {
+          "between": [
+            "z4",
+            "z7"
+          ],
+          "miles": {
+            "economy": 59000,
+            "business": 94000,
+            "first": 177000
+          }
+        },
+        {
+          "between": [
+            "z4",
+            "z8"
+          ],
+          "miles": {
+            "economy": 72000,
+            "business": 134000,
+            "first": 209000
+          }
+        },
+        {
+          "between": [
+            "z4",
+            "z10"
+          ],
+          "miles": {
+            "economy": 46000,
+            "business": 87000,
+            "first": 166000
+          }
+        },
+        {
+          "between": [
+            "z5",
+            "z5"
+          ],
+          "miles": {
+            "economy": 20000,
+            "business": 40000,
+            "first": 60000
+          }
+        },
+        {
+          "between": [
+            "z5",
+            "z6"
+          ],
+          "miles": {
+            "economy": 47000,
+            "business": 85000,
+            "first": 135000
+          }
+        },
+        {
+          "between": [
+            "z5",
+            "z7"
+          ],
+          "miles": {
+            "economy": 70000,
+            "business": 130000,
+            "first": 210000
+          }
+        },
+        {
+          "between": [
+            "z5",
+            "z8"
+          ],
+          "miles": {
+            "economy": 90000,
+            "business": 145000,
+            "first": 220000
+          }
+        },
+        {
+          "between": [
+            "z5",
+            "z10"
+          ],
+          "miles": {
+            "economy": 60000,
+            "business": 110000,
+            "first": 201000
+          }
+        },
+        {
+          "between": [
+            "z6",
+            "z6"
+          ],
+          "miles": {
+            "economy": 30000,
+            "business": 55000,
+            "first": 90000
+          }
+        },
+        {
+          "between": [
+            "z6",
+            "z7"
+          ],
+          "miles": {
+            "economy": 55000,
+            "business": 100000,
+            "first": 165000
+          }
+        },
+        {
+          "between": [
+            "z6",
+            "z8"
+          ],
+          "miles": {
+            "economy": 70000,
+            "business": 130000,
+            "first": 210000
+          }
+        },
+        {
+          "between": [
+            "z6",
+            "z10"
+          ],
+          "miles": {
+            "economy": 75000,
+            "business": 145000,
+            "first": 246000
+          }
+        },
+        {
+          "between": [
+            "z7",
+            "z7"
+          ],
+          "miles": {
+            "economy": 30000,
+            "business": 55000,
+            "first": 90000
+          }
+        },
+        {
+          "between": [
+            "z7",
+            "z8"
+          ],
+          "miles": {
+            "economy": 60000,
+            "business": 102000,
+            "first": 182000
+          }
+        },
+        {
+          "between": [
+            "z7",
+            "z10"
+          ],
+          "miles": {
+            "economy": 80000,
+            "business": 167000,
+            "first": 284000
+          }
+        },
+        {
+          "between": [
+            "z8",
+            "z8"
+          ],
+          "miles": {
+            "economy": 35000,
+            "business": 60000,
+            "first": 90000
+          }
+        },
+        {
+          "between": [
+            "z8",
+            "z10"
+          ],
+          "miles": {
+            "economy": 70000,
+            "business": 133000,
+            "first": 230000
+          }
+        }
+      ],
+      "fees": [
+        {
+          "amount": null,
+          "currency": null,
+          "per": "ticket",
+          "description": "Taxes and carrier surcharges are extra"
+        }
+      ],
+      "rules": {
+        "zone_1": "Japan rows use Zone 1-A (an international round trip of 2 sectors, plus Japan domestic connections only). Any other itinerary from Japan is Zone 1-B and costs more; 1-B is not modelled yet.",
+        "mixed_cabin": "If classes are mixed within a direction, the higher class applies; if outbound and return differ, each class's round-trip miles are halved and added.",
+        "season": "No seasonality on partner awards.",
+        "one_way": "ANA says partner awards can be booked one-way for tickets issued from June 24, 2025; the one-way chart has not been verified for this dataset yet, so only round trips are priced."
+      },
+      "notes": [
+        "Values are the current figures after the revision for awards reserved/issued from April 18, 2024.",
+        "Zone 8, Zone 9 (Central/South America) and Zone 10 country lists are long on the source page; this file lists the main countries only. Zone 9 is not included yet.",
+        "Premium Economy cannot be booked with partner awards."
+      ],
+      "effective": "2025-06-24",
+      "sources": [
+        {
+          "url": "https://www.ana.co.jp/en/tw/amc/partner-flight-awards/",
+          "title": "ANA Mileage Club Partner Flight Awards (valid for tickets issued on or after June 24, 2025)",
+          "retrieved": "2026-11-26",
+          "quality": "official"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+name: Award chart changed
+description: Report a chart that is out of date or wrong
+labels: ["data"]
+body:
+  - type: input
+    id: program
+    attributes:
+      label: Program and chart
+      placeholder: e.g. eva / eva-international
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed
+      description: Rows, old and new values, and the effective date if the airline gives one.
+    validations:
+      required: true

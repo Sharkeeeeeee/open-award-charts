@@ -1,0 +1,246 @@
+{
+  "$schema": "../schema/program.schema.json",
+  "id": "eva",
+  "name": "EVA Air Infinity MileageLands",
+  "name_zh": "長榮航空 無限萬哩遊",
+  "currency": "miles",
+  "alliance": "Star Alliance",
+  "website": "https://www.evaair.com/",
+  "charts": [
+    {
+      "id": "eva-international",
+      "name": "EVA Air / UNI Air international award tickets",
+      "pricing": "fixed",
+      "trip": "round_trip",
+      "one_way_ratio": 0.5,
+      "price_kind": "fixed",
+      "carriers": [
+        "BR",
+        "B7"
+      ],
+      "regions": {
+        "taiwan": {
+          "name": "Taiwan",
+          "countries": [
+            "TW"
+          ]
+        },
+        "hk_macau": {
+          "name": "Hong Kong / Macau",
+          "countries": [
+            "HK",
+            "MO"
+          ]
+        },
+        "asia": {
+          "name": "Asia (Taiwan, Hong Kong, Macau, Mainland China, Northeast Asia, Southeast Asia, Delhi)",
+          "countries": [
+            "TW",
+            "HK",
+            "MO",
+            "CN",
+            "JP",
+            "KR",
+            "PH",
+            "TH",
+            "VN",
+            "MY",
+            "SG",
+            "ID",
+            "KH",
+            "MM",
+            "IN"
+          ]
+        },
+        "oceania": {
+          "name": "Oceania",
+          "countries": [
+            "AU",
+            "NZ",
+            "GU",
+            "PW"
+          ]
+        },
+        "america_east": {
+          "name": "America: Chicago, New York, Houston, Dallas, Washington D.C., Toronto",
+          "airports": [
+            "ORD",
+            "JFK",
+            "EWR",
+            "IAH",
+            "DFW",
+            "IAD",
+            "YYZ"
+          ]
+        },
+        "america": {
+          "name": "America",
+          "countries": [
+            "US",
+            "CA"
+          ]
+        },
+        "europe": {
+          "name": "Europe",
+          "countries": [
+            "AL",
+            "AD",
+            "AT",
+            "BY",
+            "BE",
+            "BA",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FO",
+            "FI",
+            "FR",
+            "DE",
+            "GI",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "XK",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "MD",
+            "MC",
+            "ME",
+            "NL",
+            "MK",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SM",
+            "RS",
+            "SK",
+            "SI",
+            "ES",
+            "SE",
+            "CH",
+            "UA",
+            "GB",
+            "VA"
+          ]
+        }
+      },
+      "award_types": {
+        "standard": {
+          "name": "EVA award"
+        }
+      },
+      "rows": [
+        {
+          "label": "Taiwan – Hong Kong / Macau",
+          "between": [
+            "taiwan",
+            "hk_macau"
+          ],
+          "miles": {
+            "economy": 20000,
+            "premium_economy": null,
+            "business": 50000
+          }
+        },
+        {
+          "label": "Within Asia",
+          "between": [
+            "asia",
+            "asia"
+          ],
+          "miles": {
+            "economy": 35000,
+            "premium_economy": 40000,
+            "business": 50000
+          }
+        },
+        {
+          "label": "Asia – Oceania",
+          "between": [
+            "asia",
+            "oceania"
+          ],
+          "miles": {
+            "economy": 100000,
+            "premium_economy": null,
+            "business": 150000
+          }
+        },
+        {
+          "label": "Asia – America (Chicago, New York, Houston, Dallas, Washington D.C., Toronto)",
+          "between": [
+            "asia",
+            "america_east"
+          ],
+          "miles": {
+            "economy": 110000,
+            "premium_economy": 120000,
+            "business": 160000
+          }
+        },
+        {
+          "label": "Asia – America",
+          "between": [
+            "asia",
+            "america"
+          ],
+          "miles": {
+            "economy": 100000,
+            "premium_economy": 110000,
+            "business": 150000
+          }
+        },
+        {
+          "label": "Asia – Europe",
+          "between": [
+            "asia",
+            "europe"
+          ],
+          "miles": {
+            "economy": 100000,
+            "premium_economy": 110000,
+            "business": 150000
+          }
+        }
+      ],
+      "fees": [
+        {
+          "amount": 33,
+          "currency": "USD",
+          "per": "ticket",
+          "description": "Booking service charge (YR) for tickets issued on/after 1 Aug 2026, journeys not originating in Hong Kong; taxes and surcharges extra"
+        }
+      ],
+      "rules": {
+        "one_way": "A one-way award costs half of the round-trip award (EVA publishes both tables).",
+        "mixed_cabin": "Miles are based on the cabin of the long-haul segment; with three or more segments, the segment with the highest requirement prices the whole ticket.",
+        "stopover": "No stopovers on one-way or short-haul round trips; one stopover on long-haul round trips (America, Europe, Oceania).",
+        "taiwan_transit": "Itineraries starting in Taiwan cannot transit Taiwan, and must return to Taiwan."
+      },
+      "notes": [
+        "Business also covers Premium Laurel and Royal Laurel.",
+        "Premium Economy is N/A on Taiwan – Hong Kong/Macau and Asia – Oceania.",
+        "EVA names 'Oceania' without a country list; mapped here to Australia, New Zealand, Guam and Palau (EVA destinations).",
+        "The higher Asia – America price applies to Chicago, New York, Houston, Dallas, Washington D.C. and Toronto; maintainers mapped these cities to airports."
+      ],
+      "effective": null,
+      "sources": [
+        {
+          "url": "https://www.evaair.com/en-global/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+          "title": "Infinity MileageLands - EVA/UNI AIR award tickets",
+          "retrieved": "2026-11-26",
+          "quality": "official"
+        }
+      ]
+    }
+  ]
+}
